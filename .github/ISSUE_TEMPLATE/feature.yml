@@ -1,0 +1,85 @@
+name: ✨ Feature
+description: Propose a new feature
+title: "[Feature]: "
+labels: ["feature", "community-contribution"]
+
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A short, clear summary describing the feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A detailed explanation of the feature and context.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repos
+    attributes:
+      label: Repositories Involved
+      description: List all GitHub repositories impacted (including meta-layers or manifests).
+      placeholder: |
+        - repo-1
+        - repo-2
+    validations:
+      required: true
+
+  - type: textarea
+    id: base_tag
+    attributes:
+      label: Base Tag for Repositories
+      description: |
+        Specify the base branch or tag for each repository.
+
+        Guideline: Use the default or active branch (e.g., main or develop).
+
+        Friendly note: If unsure, start with the default branch — the contribution intake team will guide you.
+      placeholder: |
+        repo-1: develop
+        repo-2: main
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: |
+        Define clear criteria for completion:
+        - Functional behavior
+        - Edge cases
+        - Expected outputs
+        - Validation conditions
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+      description: Describe the expected behavior after implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test Cases
+      description: Describe test scenarios validating the feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reports
+    attributes:
+      label: Test Reports
+      description: Provide links or attachments to test results.
+    validations:
+      required: false
