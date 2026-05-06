@@ -1,0 +1,87 @@
+name: 🔧 Improvement / Enhancement
+description: Propose a cleanup, refactor, or enhancement
+title: "[Improvement]: "
+labels: ["enhancement", "community-contribution"]
+
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A short, clear summary describing the improvement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the current behavior and the improvement being proposed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repos
+    attributes:
+      label: Repositories Involved
+      description: List all impacted repositories (including meta-layers or manifests).
+      placeholder: |
+        - repo-1
+        - repo-2
+    validations:
+      required: true
+
+  - type: textarea
+    id: base_tag
+    attributes:
+      label: Base Tag for Repositories
+      description: |
+        Specify the base branch or tag.
+
+        Guideline: Use the default or active branch (e.g., main or develop).
+
+        Friendly note: If unsure, start with the default branch — the contribution intake team will guide you.
+      placeholder: |
+        repo-1: develop
+        repo-2: main
+    validations:
+      required: true
+
+  - type: textarea
+    id: change_desc
+    attributes:
+      label: Change Description
+      description: |
+        Include:
+        - What is changing
+        - What is not changing
+        - Expected improvements (readability, maintainability, performance, structure)
+        - Validation approach
+
+        If behavior-neutral, explicitly state there is no functional impact.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+      description: Describe the expected outcome after the improvement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test Cases
+      description: Describe validation scenarios to ensure no regressions.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reports
+    attributes:
+      label: Test Reports
+      description: Provide links or attachments to test results.
+    validations:
+      required: false
